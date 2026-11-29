@@ -1,0 +1,3 @@
+Target with stable lock | canonical lock=123 | response={"verdict":"owned","fingerprint":"sha256:e5121ad3095744a9fc8f43477e22ba1f2cab1b4d52eb78170809a4d9c90f0470","instructions":"Q3VycmVudCBGaXJzdG1hdGUgaW5zdHJ1Y3Rpb25zCg=="}
+Parent with lock replaced during final AGENTS.md read | canonical lock=456 | response={"verdict":"owned","fingerprint":"sha256:e5121ad3095744a9fc8f43477e22ba1f2cab1b4d52eb78170809a4d9c90f0470","instructions":"Q3VycmVudCBGaXJzdG1hdGUgaW5zdHJ1Y3Rpb25zCg=="}
+Target with lock replaced during final AGENTS.md read | canonical lock=456 | response=<empty, snapshot unavailable>

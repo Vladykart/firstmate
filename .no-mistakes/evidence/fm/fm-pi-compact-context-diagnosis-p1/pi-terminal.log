@@ -1,0 +1,32 @@
+
+auto
+ AUTO_DONE
+ Compacted from 66,253 tokens (ctrl+o to expand)
+ AUTO_NEXT
+ Warning: Firstmate TRUNCATED its post-compaction refresh to 58226 of 58226 safe bytes (observed 250181 refresh bytes, delivered 58226 bytes, available 58226 bytes, base context conservatively over-reserved at 5262
+ AUTO_NEXT_OK
+
+overflow
+
+manual
+ MANUAL_SEED_OK
+ Compacted from 63,804 tokens (ctrl+o to expand)
+ MANUAL_NEXT
+ Warning: Firstmate TRUNCATED its post-compaction refresh to 58217 of 58217 safe bytes (observed 250181 refresh bytes, delivered 58217 bytes, available 58217 bytes, base context conservatively over-reserved at 5271
+ MANUAL_NEXT_OK
+
+bounded
+ BOUNDED_SEED_OK
+ Compacted from 13,804 tokens (ctrl+o to expand)
+ BOUNDED_NEXT
+ BOUNDED_NEXT_OK
+
+byte
+ BOUNDED_SEED_OK
+ Compacted from 52,933 tokens (ctrl+o to expand)
+ BOUNDED_NEXT
+ Warning: Firstmate TRUNCATED its post-compaction refresh to 51987 of 51987 safe bytes (observed 250181 refresh bytes, delivered 51987 bytes, available 51987 bytes, base context conservatively over-reserved at 5357
+ BOUNDED_NEXT_OK
+ BOUNDED_NEXT2
+ Warning: Firstmate TRUNCATED its post-compaction refresh to 25521 of 25521 safe bytes (observed 250181 refresh bytes, delivered 25521 bytes, available 25521 bytes, base context conservatively over-reserved at 37659
+ BOUNDED_NEXT2_OK
